@@ -5,6 +5,7 @@
   // Point githubUrl at each project's repo, and imagePath at a screenshot in assets/projects/
   // (leave imagePath '' to keep the placeholder pattern).
   const PROJECTS = [
+    ['Painel IBGE', 'Transforms public data from the IBGE into clear, interactive visualizations. You can compare states, filter by region, and explore data on population, GDP, GDP per capita, and population density for 2022.', 'Data · JavaScript · CSS · HTML', 'https://github.com/painel-ibge', 'assets/projects/painel-ibge.avif'],
     ['NYC Airbnb Analysis', 'Exploratory data analysis on NYC Airbnb Open Data to uncover market irregularities such as hosts running 10+ listings— a segment with 3x fewer reviews and nearly 3x more idle days than typical listings.', 'Python · SQLite · Power BI', 'https://github.com/anxmarks/nyc-airbnb-analysis', 'assets/projects/nyc-airbnb.jpg'],
     ['SIM Mortality - In Progress', 'ETL pipeline of death records from Brazil national mortality registry, focused on maternal and infant mortality trends over the decade.', 'Python · SQLite · Power BI', 'https://github.com/anxmarks/sim-mortality-etl', 'assets/projects/sim-mortality.avif'],
     ['Sweet Cost', 'A mobile app for pastry shops that calculates the cost and selling price of their products—from purchased ingredients to the final recipe price—accounting for raw materials, labor, packaging, and the studios fixed costs.', 'JavaScript · TypeScript · CSS', 'https://github.com/anxmarks/sweet-cost', 'assets/projects/sweet-cost.jpg'],
