@@ -213,7 +213,7 @@ nav a.nav-cta:hover { background: var(--purple); color: #FFF6C9; }
   align-items: center;
   justify-content: center;
 }
-.section-seam { flex-wrap: nowrap; }
+.section-seam { flex-wrap: nowrap; overflow-x: clip; }
 .section-seam > div { flex: none; margin: 0 -17px; }
 
 /* ---------- Projects ---------- */
